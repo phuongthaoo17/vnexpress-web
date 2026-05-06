@@ -1,0 +1,44 @@
+body {
+  background: #f8f9fa;
+}
+
+.topbar {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.brand {
+  font-weight: 700;
+  color: #b3002d;
+  font-size: 26px;
+}
+
+.brand span {
+  color: #b3002d;
+}
+
+.nav-custom {
+  background: #a31337;
+}
+
+.nav-custom .navbar-nav .nav-link {
+  color: #fff;
+  padding: 12px 14px;
+}
+
+.nav-custom .nav-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.footer-custom {
+  background: #a31337;
+  color: #fff;
+  font-size: 14px;
+}
+h4 {
+  font-weight: bold;
+}
+
+p {
+  font-size: 14px;
+}

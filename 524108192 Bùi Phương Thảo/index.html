@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VNExpress</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+  body {
+    background: #fff;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  a {
+    color: #a31337;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+  }
+
+  img {
+    border-radius: 4px;
+    transition: 0.3s;
+  }
+
+  img:hover {
+    transform: scale(1.02);
+    opacity: 0.95;
+  }
+
+  h3 {
+    line-height: 1.3;
+  }
+
+  h6 {
+    line-height: 1.4;
+  }
+
+  p {
+    line-height: 1.6;
+  }
+
+  .small {
+    line-height: 1.5;
+  }
+
+  .topbar {
+    background: #fff;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .brand {
+    font-weight: 700;
+    color: #b3002d;
+    letter-spacing: 0.5px;
+    line-height: 1;
+  }
+
+  .nav-custom {
+    background: #a31337;
+  }
+
+  .nav-custom .nav {
+    gap: 2px;
+  }
+
+  .nav-custom .nav-link {
+    color: #fff;
+    font-size: 14px;
+    padding: 10px 12px;
+    border-radius: 0;
+  }
+
+  .nav-custom .nav-link:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+  }
+
+  .footer-custom {
+    background: #a31337;
+    color: #fff;
+    font-size: 14px;
+  }
+
+  .section-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #222;
+    border-bottom: 2px solid #e5e5e5;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+  }
+
+  .hero-title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  .hero-desc {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+  }
+
+  .news-link {
+    color: #a31337;
+    text-decoration: none;
+    font-weight: 700;
+  }
+
+  .news-link:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+  <header class="topbar py-2">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="brand fs-4 text-danger fw-bold">VNEXPRESS</div>
+    <div class="d-none d-md-block text-muted small">Thứ ba, 5/5/2026</div>
+
+    <form class="d-flex align-items-center" role="search">
+      <input class="form-control form-control-sm me-2" type="search" placeholder="Tìm kiếm...">
+      <button class="btn btn-sm btn-danger" type="submit">🔍</button>
+    </form>
+  </div>
+</header>
+  <nav class="nav-custom">
+  <div class="container">
+    <ul class="nav flex-wrap">
+      <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+      <li class="nav-item"><a class="nav-link" href="news.html">Thời sự</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Kinh doanh</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Công nghệ</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Thể thao</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Giải trí</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Đời sống</a></li>
+      <li class="nav-item"><a class="nav-link" href="about.html">Giới thiệu</a></li>
+      <li class="nav-item"><a class="nav-link" href="form.html">Đăng ký</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="bg-light p-2 mb-3">
+  <strong>Tin nóng:</strong> Kinh tế Việt Nam tăng trưởng mạnh trong năm 2026
+</div>
+
+<main>
+  <div class="container mt-4">
+
+    <!-- Hàng 1: tin nổi bật -->
+    <a href="detail.html" class="text-decoration-none text-reset">
+  <div class="row g-4 align-items-start">
+
+    <div class="col-lg-7">
+      <img src="Media/z7791998337997faf408d30ba4f387-9118-8752-1777957489.png"
+           class="img-fluid rounded">
+    </div>
+
+    <div class="col-lg-5">
+      <h2 class="hero-title">
+        Tổng Bí thư, Chủ tịch nước Tô Lâm đến New Delhi...
+      </h2>
+
+      <p class="hero-desc">
+        Chuyến thăm nhằm tăng cường quan hệ hợp tác...
+      </p>
+
+      <span class="news-link">Xem chi tiết</span>
+    </div>
+
+  </div>
+</a>
+    <!-- Hàng 2: cột tin chính + sidebar -->
+    <div class="row mt-4 g-4">
+
+      <!-- Cột trái -->
+      <div class="col-lg-8">
+        <h4 class="section-title">Thời sự</h4>
+
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="card border-0 shadow-sm h-100">
+              <img src="Media/HUY-7126-2620-1777286763.png" class="card-img-top" alt="Tin 1">
+              <div class="card-body">
+                <h6 class="fw-bold">Kết quả xổ số Trà Vinh hôm nay</h6>
+                <p class="text-muted small mb-0">Cập nhật nhanh kết quả mở thưởng mới nhất.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card border-0 shadow-sm h-100">
+              <img src="Media/anh1.png" class="card-img-top" alt="Tin 2">
+              <div class="card-body">
+                <h6 class="fw-bold">Công nghệ và nhịp sống số</h6>
+                <p class="text-muted small mb-0">Xu hướng công nghệ đang được quan tâm hiện nay.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <div class="row mb-3">
+            <div class="col-md-4">
+              <img src="Media/anh2.png" class="img-fluid rounded" alt="Tin phụ">
+            </div>
+            <div class="col-md-8">
+              <h6 class="fw-bold">Giá vàng hôm nay biến động mạnh</h6>
+              <p class="text-muted small">
+                Thị trường vàng trong nước ghi nhận nhiều biến động đáng chú ý.
+              </p>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-md-4">
+              <img src="Media/anh3.png" class="img-fluid rounded" alt="Tin phụ">
+            </div>
+            <div class="col-md-8">
+              <h6 class="fw-bold">Học sinh bước vào kỳ thi quan trọng</h6>
+              <p class="text-muted small">
+                Kỳ thi năm nay có nhiều thay đổi về hình thức và nội dung.
+              </p>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-md-4">
+              <img src="Media/anh4.png" class="img-fluid rounded" alt="Tin phụ">
+            </div>
+            <div class="col-md-8">
+              <h6 class="fw-bold">Thể thao Việt Nam đạt thành tích cao</h6>
+              <p class="text-muted small">
+                Các vận động viên tiếp tục giành nhiều kết quả tốt tại đấu trường quốc tế.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar phải -->
+      <div class="col-lg-4">
+        <h4 class="section-title">Tin mới</h4>
+
+        <div class="mb-3">
+          <img src="Media/anh5.png" class="img-fluid rounded mb-2" alt="Tin mới 1">
+          <p class="fw-bold small mb-1">Tin nóng trong ngày</p>
+        </div>
+
+        <div class="mb-3">
+          <img src="Media/anh6.png" class="img-fluid rounded mb-2" alt="Tin mới 2">
+          <p class="fw-bold small mb-1">Cập nhật thị trường</p>
+        </div>
+
+        <div class="mb-3">
+          <img src="Media/anh7.png" class="img-fluid rounded mb-2" alt="Tin mới 3">
+          <p class="fw-bold small mb-1">Xu hướng công nghệ</p>
+        </div>
+
+        <h4 class="section-title mt-4">Giá vàng</h4>
+        <table class="table table-sm table-bordered">
+          <tbody>
+            <tr>
+              <td>SJC</td>
+              <td>86,500</td>
+              <td>88,500</td>
+            </tr>
+            <tr>
+              <td>9999</td>
+              <td>74,300</td>
+              <td>76,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+  <footer class="footer-custom text-center py-2 mt-4">
+    © 2026 VNExpress - Bài tập môn Thiết kế giao diện Website
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VNExpress Mini</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+  body {
+    background: #fff;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .topbar {
+    background: #fff;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .brand {
+    font-weight: 700;
+    color: #b3002d;
+    letter-spacing: 0.5px;
+    line-height: 1;
+  }
+
+  .brand span {
+    color: #b3002d;
+  }
+
+  .nav-custom {
+    background: #a31337;
+  }
+
+  .nav-custom .nav {
+    gap: 2px;
+  }
+
+  .nav-custom .nav-link {
+    color: #fff;
+    font-size: 14px;
+    padding: 10px 12px;
+    border-radius: 0;
+  }
+
+  .nav-custom .nav-link:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+  }
+
+  .footer-custom {
+    background: #a31337;
+    color: #fff;
+    font-size: 14px;
+  }
+
+  .section-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #222;
+    border-bottom: 2px solid #e5e5e5;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+  }
+
+  .hero-title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  .hero-desc {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+  }
+
+  .news-link {
+    color: #a31337;
+    text-decoration: none;
+    font-weight: 700;
+  }
+
+  .news-link:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+  <header class="topbar py-2">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="brand fs-4 text-danger fw-bold">VNEXPRESS</div>
+      <div class="d-none d-md-block text-muted small">Thứ ba, 5/5/2026</div>
+      <form class="d-flex" role="search">
+        <input class="form-control form-control-sm me-2" type="search" placeholder="Tìm kiếm...">
+        <button class="btn btn-sm btn-danger" type="submit">🔍</button>
+      </form>
+    </div>
+  </header>
+
+  <nav class="nav-custom">
+  <div class="container">
+    <ul class="nav flex-wrap">
+      <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+      <li class="nav-item"><a class="nav-link" href="news.html">Thời sự</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Kinh doanh</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Công nghệ</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Thể thao</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Giải trí</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Đời sống</a></li>
+      <li class="nav-item"><a class="nav-link" href="about.html">Giới thiệu</a></li>
+      <li class="nav-item"><a class="nav-link" href="form.html">Đăng ký</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <div class="container mt-4">
+
+    <h3 class="section-title">Thời sự</h3>
+
+    <!-- Tin 1 -->
+    <div class="row mb-4">
+      <div class="col-md-4">
+        <img src="Media/hinh-1778058091-1633-1778058263.png" class="img-fluid">
+      </div>
+      <div class="col-md-8">
+        <h5 class="fw-bold">Tổng Bí thư, Chủ tịch nước Tô Lâm thăm Ấn Độ</h5>
+        <p class="text-muted">
+          Chuyến thăm nhằm tăng cường quan hệ hợp tác giữa hai nước trong nhiều lĩnh vực.
+        </p>
+      </div>
+    </div>
+
+    <!-- Tin 2 -->
+    <div class="row mb-4">
+      <div class="col-md-4">
+        <img src="Media/2-Day-chuyen-han-robot-tai-nha-2459-3266-1778031817.png" class="img-fluid">
+      </div>
+      <div class="col-md-8">
+        <h5 class="fw-bold">Kết quả xổ số Trà Vinh hôm nay</h5>
+        <p class="text-muted">
+          Cập nhật nhanh kết quả mở thưởng mới nhất.
+        </p>
+      </div>
+    </div>
+
+    <!-- Tin 3 -->
+    <div class="row mb-4">
+      <div class="col-md-4">
+        <img src="Media/233a2546-1778048370-9426-1778048893.png" class="img-fluid">
+      </div>
+      <div class="col-md-8">
+        <h5 class="fw-bold">Công nghệ và xu hướng mới</h5>
+        <p class="text-muted">
+          Những thay đổi đáng chú ý trong lĩnh vực công nghệ hiện nay.
+        </p>
+      </div>
+    </div>
+
+    <!-- Danh sách có đánh số -->
+    <h4 class="section-title mt-4">Tin nổi bật</h4>
+    <ol>
+      <li>Kinh tế Việt Nam phục hồi mạnh</li>
+      <li>Xuất khẩu tăng trưởng cao</li>
+      <li>Thị trường chứng khoán khởi sắc</li>
+    </ol>
+
+  </div>
+</main>
+
+  <footer class="footer-custom text-center py-2 mt-4">
+    © 2026 VNExpress Mini - Bài tập môn Thiết kế giao diện Website
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
